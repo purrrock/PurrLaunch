@@ -1,0 +1,34 @@
+{
+  "name": "purrlaunch-tests",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "**PurrLaunch** — это лаунчер и полнофункциональный менеджер пакетов для смарт-часов на базе Glyphix OS (например, DT NO.1 и совместимых на платформе Actions Semiconductor ATS3085S).",
+  "main": "babel.config.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "dependencies": {
+    "esmock": "^2.7.6"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
+    "babel-jest": "^30.4.1",
+    "jest": "^30.4.2"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/purrrock/PurrLaunch.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/purrrock/PurrLaunch/issues"
+  },
+  "homepage": "https://github.com/purrrock/PurrLaunch#readme"
+}
