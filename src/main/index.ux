@@ -100,6 +100,26 @@
       this.loadApps();
     },
 
+    onBackPress() {
+      if (this.currentView === 'main') {
+        return false;
+      }
+
+      if (this.currentView === 'menu') {
+        this.openMain();
+      } else if (this.currentView === 'sysinfo' || this.currentView === 'file_manager' || this.currentView === 'uninstall') {
+        this.openMenu();
+      } else if (this.currentView === 'confirm') {
+        this.cancelUninstall();
+      } else if (this.currentView === 'post_install_confirm') {
+        this.skipDeletePkg();
+      } else {
+        this.openMain();
+      }
+
+      return true;
+    },
+
     loadApps() {
       const appIds = pkg.list("app");
       let result = [];
