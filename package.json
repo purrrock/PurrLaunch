@@ -1,0 +1,27 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "**PurrLaunch** — это лаунчер и полнофункциональный менеджер пакетов для смарт-часов на базе Glyphix OS (например, DT NO.1 и совместимых на платформе Actions Semiconductor ATS3085S).",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/purrrock/PurrLaunch.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/purrrock/PurrLaunch/issues"
+  },
+  "homepage": "https://github.com/purrrock/PurrLaunch#readme",
+  "devDependencies": {
+    "vitest": "^4.1.10"
+  }
+}
