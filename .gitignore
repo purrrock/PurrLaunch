@@ -33,3 +33,4 @@ tempCodeRunnerFile.py
 # Glyphix
 .glyphix-work
 *.pkg
+node_modules/
